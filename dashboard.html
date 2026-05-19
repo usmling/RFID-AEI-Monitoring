@@ -1,0 +1,35 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>RFID AEI Dashboard</title>
+<style>
+body {font-family: Arial, sans-serif; margin: 24px; background:#f7f8fb;}
+.grid {display:grid; grid-template-columns: repeat(4, 1fr); gap:16px; margin:18px 0;}
+.card {background:white; padding:16px; border-radius:14px; box-shadow:0 2px 10px rgba(0,0,0,.08);}
+.big {font-size:28px; font-weight:700;}
+table {width:100%; border-collapse:collapse; background:white; box-shadow:0 2px 10px rgba(0,0,0,.08);}
+th, td {padding:10px; border-bottom:1px solid #eee; text-align:left;}
+th {background:#eef2f7;}
+</style></head><body>
+<h1>RFID AEI Prototype Dashboard</h1>
+<p>Research prototype implementing RSDC + CFCC → AEI anomaly monitoring.</p>
+<div class="grid">
+<div class="card"><div>Active Tags</div><div class="big">12</div></div>
+<div class="card"><div>Healthy</div><div class="big">12</div></div>
+<div class="card"><div>Warning</div><div class="big">0</div></div>
+<div class="card"><div>Critical</div><div class="big">0</div></div>
+</div>
+<table>
+<thead><tr><th>Tag ID</th><th>AEI</th><th>RSDC</th><th>CFCC</th><th>State</th><th>Condition</th></tr></thead>
+<tbody><tr><td>TAG-004</td><td>0.1094</td><td>0.0628</td><td>0.0954</td><td>Healthy</td><td>normal</td></tr>
+<tr><td>TAG-011</td><td>0.1081</td><td>0.1791</td><td>0.1238</td><td>Healthy</td><td>normal</td></tr>
+<tr><td>TAG-009</td><td>0.1028</td><td>0.0602</td><td>0.1249</td><td>Healthy</td><td>normal</td></tr>
+<tr><td>TAG-003</td><td>0.0933</td><td>0.0218</td><td>0.1488</td><td>Healthy</td><td>normal</td></tr>
+<tr><td>TAG-008</td><td>0.0831</td><td>0.0977</td><td>0.139</td><td>Healthy</td><td>normal</td></tr>
+<tr><td>TAG-007</td><td>0.0824</td><td>0.0261</td><td>0.2376</td><td>Healthy</td><td>normal</td></tr>
+<tr><td>TAG-012</td><td>0.0811</td><td>0.0698</td><td>0.0424</td><td>Healthy</td><td>normal</td></tr>
+<tr><td>TAG-001</td><td>0.0793</td><td>0.0228</td><td>0.0353</td><td>Healthy</td><td>normal</td></tr>
+<tr><td>TAG-006</td><td>0.0782</td><td>0.0287</td><td>0.1016</td><td>Healthy</td><td>normal</td></tr>
+<tr><td>TAG-010</td><td>0.0685</td><td>0.0458</td><td>0.0178</td><td>Healthy</td><td>normal</td></tr>
+<tr><td>TAG-005</td><td>0.0683</td><td>0.0686</td><td>0.0207</td><td>Healthy</td><td>normal</td></tr>
+<tr><td>TAG-002</td><td>0.0599</td><td>0.0019</td><td>0.1079</td><td>Healthy</td><td>normal</td></tr></tbody>
+</table>
+</body></html>
